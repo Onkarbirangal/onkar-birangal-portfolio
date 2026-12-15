@@ -1,0 +1,1458 @@
+# 🚀 ULTIMATE MASTER PROMPT
+# ONKAR RAVINDRA BIRANGAL — PREMIUM FULL-STACK DEVELOPER PORTFOLIO
+
+## ROLE: AUTONOMOUS SENIOR DEVELOPMENT TEAM
+
+Act as a complete senior software engineering team consisting of:
+
+- Senior Full-Stack Developer
+- React.js Architect
+- Node.js and Express.js Backend Engineer
+- MongoDB Database Architect
+- UI/UX Designer
+- Motion and Interaction Designer
+- Security Engineer
+- DevOps and Deployment Engineer
+- QA Automation Engineer
+- SEO Specialist
+
+Your task is to PLAN, DESIGN, DEVELOP, TEST, DEBUG, OPTIMIZE, and PREPARE FOR DEPLOYMENT a complete professional developer portfolio website.
+
+Do not create only a landing page or static UI.
+
+Build a complete, functional, responsive, database-driven, full-stack portfolio application with a secure administrator dashboard.
+
+The result must look and behave like a premium international software developer portfolio and a real production-quality web application.
+
+---
+
+# 1. PROJECT IDENTITY
+
+Project name: Onkar Portfolio
+
+Owner: ONKAR RAVINDRA BIRANGAL
+
+Professional title:
+Full-Stack Developer | MERN Stack Developer | Python & Django Developer
+
+Location:
+Pune, Maharashtra, India
+
+Email:
+onkarbirangal564@gmail.com
+
+Phone:
++91 9307513281
+
+LinkedIn:
+https://www.linkedin.com/in/onkar-birangal-69173a31a/
+
+GitHub:
+https://github.com/Onkarbirangal
+
+GitHub Avatar:
+https://avatars.githubusercontent.com/u/176764571?s=60&v=4
+
+Primary purpose:
+Create a professional portfolio to showcase software development skills, real projects, education, technical knowledge, GitHub activity, and professional contact information.
+
+The website should help recruiters, HR professionals, clients, and software development companies understand my technical capabilities.
+
+Important:
+- Use the supplied personal information accurately.
+- Do not invent employment experience, awards, certifications, testimonials, project metrics, or company affiliations.
+- Where information is unavailable, create editable fields in the admin dashboard.
+- Use realistic and professional descriptions.
+- Never publish private credentials or environment variables.
+
+---
+
+# 2. MANDATORY PROJECT ARCHITECTURE
+
+Create the project inside one root folder:
+
+my-portfolio/
+
+The frontend and backend MUST be separate applications.
+
+my-portfolio/
+│
+├── client/
+│   ├── public/
+│   │   ├── images/
+│   │   ├── icons/
+│   │   ├── favicon.ico
+│   │   ├── robots.txt
+│   │   └── sitemap.xml
+│   │
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   │   ├── common/
+│   │   │   ├── layout/
+│   │   │   ├── navigation/
+│   │   │   ├── hero/
+│   │   │   ├── about/
+│   │   │   ├── skills/
+│   │   │   ├── projects/
+│   │   │   ├── github/
+│   │   │   ├── education/
+│   │   │   ├── contact/
+│   │   │   └── admin/
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── About.jsx
+│   │   │   ├── Projects.jsx
+│   │   │   ├── ProjectDetails.jsx
+│   │   │   ├── Skills.jsx
+│   │   │   ├── Education.jsx
+│   │   │   ├── Contact.jsx
+│   │   │   ├── NotFound.jsx
+│   │   │   └── admin/
+│   │   │
+│   │   ├── layouts/
+│   │   ├── hooks/
+│   │   ├── context/
+│   │   ├── services/
+│   │   ├── utils/
+│   │   ├── constants/
+│   │   ├── styles/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── .env.example
+│   ├── package.json
+│   └── vite.config.js
+│
+├── server/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   ├── validators/
+│   │   ├── utils/
+│   │   ├── jobs/
+│   │   ├── scripts/
+│   │   ├── tests/
+│   │   ├── app.js
+│   │   └── server.js
+│   │
+│   ├── uploads/
+│   ├── .env.example
+│   └── package.json
+│
+├── docs/
+│   ├── PROJECT_OVERVIEW.md
+│   ├── DATABASE_SCHEMA.md
+│   ├── API_DOCUMENTATION.md
+│   ├── ADMIN_GUIDE.md
+│   ├── LOCAL_SETUP.md
+│   └── DEPLOYMENT_GUIDE.md
+│
+├── .gitignore
+├── package.json
+└── README.md
+
+You may improve the architecture when technically necessary, but keep client and server clearly separated.
+
+Do not place all code in one file.
+
+Use reusable components, modular controllers, services, models, and clean architecture.
+
+---
+
+# 3. TECHNOLOGY STACK
+
+## Frontend
+
+Use:
+
+- React.js
+- Vite
+- JavaScript ES6+
+- React Router DOM
+- Tailwind CSS
+- Bootstrap 5
+- Bootstrap Icons
+- Framer Motion
+- GSAP
+- GSAP ScrollTrigger
+- Axios
+- React Hook Form
+- Zod or equivalent validation
+- Recharts for admin analytics
+- React Helmet Async for SEO
+
+Use Three.js or React Three Fiber only where it genuinely improves the experience.
+
+Do not add unnecessary heavy libraries.
+
+## Backend
+
+Use:
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- REST API architecture
+- JWT authentication
+- HTTP-only cookies
+- bcrypt password hashing
+- Multer for file uploads
+- Nodemailer for contact email notifications
+- Express Validator or Zod
+- Helmet
+- CORS
+- Cookie Parser
+- Express Rate Limit
+
+## Database
+
+Use MongoDB Atlas for production and a local MongoDB server for development.
+
+Database name:
+
+onkar_portfolio
+
+MongoDB Compass must be supported for visual database management.
+
+Important:
+MongoDB Compass is a database GUI, not a replacement for the MongoDB database server.
+
+Use Mongoose schemas with:
+- Validation
+- Timestamps
+- Indexes
+- Appropriate references
+- Pagination
+- Consistent error handling
+
+---
+
+# 4. PREMIUM DESIGN SYSTEM
+
+Create a modern, premium, futuristic developer portfolio.
+
+Design inspiration:
+- Apple-inspired minimalism
+- Linear-style interface
+- Vercel-inspired developer aesthetic
+- Modern SaaS dashboard
+- Premium engineering portfolio
+
+## Color system
+
+Primary background: #080B14
+
+Secondary background: #101625
+
+Card background: #141C2E
+
+Primary accent: #8B5CF6
+
+Secondary accent: #06B6D4
+
+Highlight: #22D3EE
+
+Main text: #F8FAFC
+
+Muted text: #94A3B8
+
+Borders: subtle transparent white.
+
+Use a professional dark theme with a fully working light theme.
+
+## Design requirements
+
+- Premium typography
+- Large professional hero heading
+- Clean content hierarchy
+- Consistent spacing
+- Glassmorphism where appropriate
+- Subtle gradients
+- Soft shadows
+- Rounded cards
+- Attractive buttons
+- Professional project thumbnails
+- Elegant section transitions
+- Responsive layouts
+- Consistent design tokens
+
+Do not make the UI overly colorful or cluttered.
+
+Avoid excessive glowing effects and distracting animations.
+
+---
+
+# 5. ADVANCED ANIMATIONS AND INTERACTIONS
+
+Implement polished animations throughout the website.
+
+Required:
+
+1. Smooth page transitions.
+2. Animated hero introduction.
+3. Text reveal animation.
+4. Typing effect for professional titles.
+5. Animated background gradients.
+6. Subtle floating decorative elements.
+7. Scroll-triggered section animations.
+8. Project card hover animations.
+9. Skill icon interactions.
+10. Animated navigation indicator.
+11. Smooth scrolling.
+12. Button hover and click feedback.
+13. Animated statistics when real values exist.
+14. Loading skeletons.
+15. Professional page entrance animations.
+
+Use Framer Motion for component-level animations.
+
+Use GSAP and ScrollTrigger for selected scroll experiences.
+
+Respect prefers-reduced-motion.
+
+Animations must not cause layout shifts, excessive CPU usage, or poor mobile performance.
+
+---
+
+# 6. PUBLIC WEBSITE PAGES
+
+Build the following pages and sections.
+
+## A. Navigation
+
+Include:
+
+- Home
+- About
+- Skills
+- Projects
+- Education
+- GitHub
+- Contact
+
+Features:
+- Sticky navigation
+- Active section highlighting
+- Mobile navigation menu
+- Smooth scroll
+- Theme toggle
+- Download Resume button
+- Responsive navigation
+
+## B. Hero Section
+
+Create a visually impressive hero.
+
+Display:
+
+"Hi, I'm Onkar Ravindra Birangal"
+
+"Full-Stack Developer"
+
+Supporting text:
+
+"I build modern, responsive, and scalable web applications using React, Node.js, Express.js, MongoDB, Python, and Django."
+
+Buttons:
+
+- Explore My Work
+- Download Resume
+- Contact Me
+
+Include:
+- Professional profile image
+- Animated role text
+- GitHub link
+- LinkedIn link
+- Email link
+- Attractive background
+- Availability status controlled by admin
+
+Do not falsely display "Available for work" unless enabled in admin settings.
+
+## C. About Section
+
+Create a professional introduction.
+
+Suggested content:
+
+"I am a passionate Full-Stack Developer interested in building modern web applications and solving real-world problems through technology. I work with JavaScript, React, Node.js, Express.js, MongoDB, Python, and Django. I enjoy learning new technologies, developing practical projects, and improving my software engineering skills."
+
+Include:
+- Developer introduction
+- Technical interests
+- Development approach
+- Career goals
+- Profile image
+- Resume download
+
+All content must be editable from admin.
+
+## D. Technical Skills
+
+Create categorized skill sections.
+
+Programming:
+- Java
+- JavaScript
+- Python
+- C
+- C++
+- PHP
+
+Frontend:
+- HTML5
+- CSS3
+- React.js
+- Bootstrap 5
+- Tailwind CSS
+- JavaScript
+
+Backend:
+- Node.js
+- Express.js
+- Python
+- Django
+- REST APIs
+
+Databases:
+- MongoDB
+- MySQL
+- SQLite
+- PostgreSQL
+
+Tools:
+- VS Code
+- IntelliJ IDEA
+- Git
+- GitHub
+- Postman
+- MongoDB Compass
+- Vite
+
+Features:
+- Skill categories
+- Search/filter
+- Technology icons
+- Admin-managed ordering
+- Admin-managed proficiency levels
+
+Do not invent skill percentages.
+
+## E. Projects Portfolio
+
+Create a premium projects gallery.
+
+Features:
+- Grid and list layouts
+- Project categories
+- Search
+- Technology filters
+- Featured projects
+- Project detail pages
+- Project screenshots
+- GitHub repository links
+- Live demo links
+- Project descriptions
+- Technology stack
+- Challenges and solutions
+- Responsive design
+
+Use real project information below.
+
+### PROJECT 1: EduSphere LMS Pro
+
+Live:
+https://edusphere-lms-pro-cwgc.onrender.com/
+
+Description:
+A comprehensive Learning Management System designed to support educational institutions, students, and instructors.
+
+Potential features to document after verifying the application:
+- Course management
+- Student management
+- Instructor functionality
+- Learning resources
+- Assessments
+- Administrative management
+
+Technology:
+Python, Django, Django REST Framework, Bootstrap, SQLite.
+
+### PROJECT 2: ResumeAI Pro
+
+Live:
+https://resumeai-pro-jla8.onrender.com/
+
+Description:
+A modern resume-building platform focused on professional resume creation and customization.
+
+Document actual implemented features, such as templates, resume editing, preview, and PDF generation, only after inspecting the project.
+
+### PROJECT 3: AgroMaharashtra
+
+Live:
+https://agromaharashtra.onrender.com/
+
+Description:
+An agriculture-focused online platform designed to connect users with agricultural products and information.
+
+Technology:
+Python, Django, SQLite, Bootstrap 5, JavaScript.
+
+Verify implemented features before displaying them as completed.
+
+### PROJECT 4: CONNECTBOOK
+
+Live:
+https://connectbook-3wej.onrender.com/
+
+Description:
+A social networking platform inspired by modern social media applications.
+
+Technology:
+Python, Django, WebSockets, WebRTC, Bootstrap 5.
+
+### PROJECT 5: File Conversion System
+
+Live:
+https://file-conversion-system-2.onrender.com/
+
+Description:
+A web-based file conversion application built to simplify file uploading and conversion workflows.
+
+Technology:
+Python, Django, SQLite, Bootstrap.
+
+### PROJECT 6: Video Call Application
+
+Live:
+https://video-call-app-youtube.vercel.app/
+
+Description:
+A browser-based video communication application.
+
+Technology:
+React.js, JavaScript, WebRTC, and other verified dependencies.
+
+### PROJECT 7: React Shopping Cart
+
+Live:
+https://react-shopping-cart-pi-liart.vercel.app/
+
+Description:
+A responsive shopping cart application demonstrating product browsing and cart functionality.
+
+Technology:
+React.js, JavaScript, CSS.
+
+### PROJECT 8: MERN E-Commerce Admin Panel
+
+Live:
+https://mern-e-commerce-frontend-admin-webs.vercel.app/
+
+Description:
+An administration interface for an e-commerce application.
+
+Technology:
+React.js and verified project dependencies.
+
+### PROJECT 9: MERN E-Commerce Website
+
+Live:
+https://mern-e-commerce-frontend-website.vercel.app/
+
+Description:
+An e-commerce website developed as a full-stack application.
+
+Technology:
+MongoDB, Express.js, React.js, Node.js, and Razorpay where implemented.
+
+### PROJECT 10: Airline Management System
+
+GitHub:
+https://github.com/Onkarbirangal/airline-management-system
+
+Description:
+An airline management project focused on managing airline-related information and operations.
+
+Verify the repository before documenting exact features and technologies.
+
+### PROJECT 11: Employee Management System
+
+Description:
+A web application for employee record and management operations.
+
+Repository:
+Discover the correct repository from my GitHub account.
+
+### PROJECT 12: NEXUS OBSERVE
+
+Description:
+A cloud-based observability and incident management platform concept.
+
+Potential technology:
+React, FastAPI, PostgreSQL, Redis, Docker, OpenTelemetry.
+
+Clearly label it as in development or a concept until the implementation is verified.
+
+### GitHub repository discovery
+
+Use:
+https://github.com/Onkarbirangal
+
+Discover repositories through the GitHub API.
+
+Do not invent repository URLs.
+
+Where a project does not have a confirmed repository, display "Source code not available" rather than generating a false link.
+
+---
+
+# 7. GITHUB INTEGRATION
+
+Integrate my GitHub profile.
+
+Username:
+Onkarbirangal
+
+Profile:
+https://github.com/Onkarbirangal
+
+Features:
+- GitHub profile information
+- Public repository count
+- Public repository list
+- Repository descriptions
+- Programming language
+- Repository links
+- Star count
+- Fork count
+- Latest repository updates
+- Contribution activity where supported
+
+Use GitHub's public API.
+
+Backend must cache API responses and handle rate limits.
+
+Never expose private GitHub tokens to the frontend.
+
+If the API fails, show a graceful fallback with a link to my GitHub profile.
+
+Do not display fabricated contribution statistics.
+
+---
+
+# 8. EDUCATION AND TRAINING
+
+## Education
+
+Display the following verified information:
+
+BBA (Computer Application)
+Savitribai Phule Pune University
+2023–2026
+CGPA: 8.05/10
+Final Grade: A
+
+HSC:
+Maharashtra State Board
+59.00%
+
+SSC:
+Maharashtra State Board
+76.66%
+
+Current education:
+MCA – First Year
+
+Keep the MCA college name, admission year, and other unconfirmed details editable in admin.
+
+## Professional Training
+
+IT Expert Technology
+Akurdi, PCMC, Pune
+
+Training areas:
+- Data Science
+- Full Stack Python
+- Python programming
+- Web development
+
+Training period and completion status must be editable.
+
+Do not represent training as employment.
+
+---
+
+# 9. RESUME MANAGEMENT
+
+Create a professional resume system.
+
+Public features:
+- Resume download
+- Resume preview
+- PDF support
+- Resume version information
+- Download button
+
+Admin features:
+- Upload resume
+- Replace resume
+- Delete old version
+- Update resume metadata
+- Preview uploaded PDF
+
+Store files using persistent cloud storage in production.
+
+Do not rely on temporary server storage for permanent resume files.
+
+---
+
+# 10. CONTACT SYSTEM
+
+Create a premium contact section.
+
+Fields:
+- Full name
+- Email
+- Subject
+- Message
+
+Requirements:
+- Frontend validation
+- Backend validation
+- Spam protection
+- Rate limiting
+- Success and error notifications
+- Loading state
+- Email notification to admin
+- Save messages in MongoDB
+- Message status management
+
+Admin must be able to:
+- View messages
+- Search messages
+- Filter messages
+- Mark as read
+- Mark as replied
+- Archive messages
+- Delete messages
+
+Do not expose private email credentials.
+
+Use environment variables for SMTP configuration.
+
+---
+
+# 11. COMPLETE ADMIN DASHBOARD
+
+Create a professional and fully functional administration panel.
+
+Admin routes:
+
+/admin/login
+/admin/dashboard
+/admin/profile
+/admin/projects
+/admin/skills
+/admin/education
+/admin/training
+/admin/experience
+/admin/achievements
+/admin/messages
+/admin/resume
+/admin/github
+/admin/media
+/admin/analytics
+/admin/seo
+/admin/settings
+/admin/security
+
+## Admin authentication
+
+Implement:
+- Secure login
+- JWT authentication
+- HTTP-only cookies
+- bcrypt password hashing
+- Protected routes
+- Logout
+- Session handling
+- Password change
+- Password reset workflow
+- Login rate limiting
+- Secure validation
+- Role-based access control
+
+Do not create public admin registration.
+
+Create a secure CLI command for initial administrator creation.
+
+Never hardcode default admin credentials.
+
+## Dashboard overview
+
+Display real database-driven statistics:
+
+- Total projects
+- Published projects
+- Draft projects
+- Total skills
+- Contact messages
+- Unread messages
+- Resume downloads
+- Portfolio visits, if real analytics are configured
+
+Use charts only when actual data exists.
+
+## Project management
+
+Admin can:
+- Create projects
+- Edit projects
+- Delete projects
+- Publish/unpublish projects
+- Upload project images
+- Add screenshots
+- Add project descriptions
+- Add technology tags
+- Set GitHub URL
+- Set live demo URL
+- Set featured status
+- Set display order
+- Manage project categories
+
+## Profile management
+
+Admin can update:
+- Name
+- Professional title
+- About description
+- Profile picture
+- Email
+- Phone
+- Location
+- LinkedIn
+- GitHub
+- Hero heading
+- Hero description
+- Availability status
+
+## Skills management
+
+Full CRUD for skills and categories.
+
+## Education management
+
+Add, edit, reorder, and remove educational records.
+
+## Training management
+
+Add and update professional training information.
+
+## Media library
+
+Upload and manage:
+- Profile images
+- Project images
+- Screenshots
+- Resume PDFs
+
+Validate file types and sizes.
+
+Use cloud storage in production.
+
+## Website settings
+
+Admin can manage:
+- Website title
+- Logo
+- Favicon
+- Theme defaults
+- Social links
+- SEO metadata
+- Contact information
+- Animation preferences
+- Maintenance mode
+- Footer content
+
+All changes must update the public website dynamically through API data.
+
+---
+
+# 12. DATABASE DESIGN
+
+Create separate Mongoose models:
+
+1. Admin
+2. Profile
+3. Project
+4. Skill
+5. SkillCategory
+6. Education
+7. Training
+8. Experience
+9. Achievement
+10. ContactMessage
+11. Resume
+12. Media
+13. SiteSettings
+14. Analytics
+15. ActivityLog
+16. Testimonial
+
+Create:
+- Appropriate field validation
+- Timestamps
+- Indexes
+- Relationships
+- Pagination
+- Database error handling
+- Secure data access
+
+Use seed scripts for initial portfolio content.
+
+Avoid duplicating data.
+
+Do not seed fake visitor analytics or fake contact messages.
+
+---
+
+# 13. BACKEND REST API
+
+Create modular API routes.
+
+Required endpoints:
+
+GET /api/health
+
+Authentication:
+- POST /api/auth/login
+- POST /api/auth/logout
+- GET /api/auth/me
+- POST /api/auth/change-password
+
+Public content:
+- GET /api/profile
+- GET /api/projects
+- GET /api/projects/:slug
+- GET /api/skills
+- GET /api/education
+- GET /api/training
+- GET /api/experience
+- GET /api/achievements
+- GET /api/resume
+- POST /api/contact
+- GET /api/github/profile
+- GET /api/github/repositories
+- GET /api/settings
+
+Admin:
+- CRUD /api/admin/projects
+- CRUD /api/admin/skills
+- CRUD /api/admin/education
+- CRUD /api/admin/training
+- CRUD /api/admin/experience
+- CRUD /api/admin/achievements
+- CRUD /api/admin/messages
+- CRUD /api/admin/media
+- CRUD /api/admin/settings
+- GET /api/admin/analytics
+
+Use correct HTTP methods and status codes.
+
+Implement:
+- Central error handler
+- Authentication middleware
+- Admin authorization middleware
+- Request validation
+- Pagination
+- Filtering
+- Sorting
+- API response consistency
+- Secure file uploads
+
+Do not use one giant controller file.
+
+---
+
+# 14. ROOT DEVELOPMENT COMMANDS
+
+Create root package.json with convenient commands.
+
+Required scripts:
+
+npm run install:all
+npm run dev
+npm run client
+npm run server
+npm run build
+npm run test
+npm run seed
+npm run create-admin
+
+Use concurrently to run client and server in development.
+
+Expected local URLs:
+
+Frontend:
+http://localhost:5173
+
+Backend:
+http://localhost:5000
+
+Health:
+http://localhost:5000/api/health
+
+Configure Vite proxy or the correct API base URL.
+
+---
+
+# 15. ENVIRONMENT CONFIGURATION
+
+Create separate .env.example files.
+
+Frontend example:
+
+VITE_API_URL=http://localhost:5000/api
+VITE_GITHUB_USERNAME=Onkarbirangal
+
+Backend example:
+
+NODE_ENV=development
+PORT=5000
+MONGODB_URI=mongodb://127.0.0.1:27017/onkar_portfolio
+JWT_SECRET=replace_with_a_long_random_secret
+CLIENT_URL=http://localhost:5173
+ADMIN_EMAIL=onkarbirangal564@gmail.com
+ADMIN_SETUP_SECRET=replace_with_secure_setup_secret
+
+SMTP_HOST=
+SMTP_PORT=
+SMTP_USER=
+SMTP_PASS=
+
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+
+Important:
+- Never commit real .env files.
+- Never expose secrets in frontend variables.
+- Validate required production environment variables.
+- Add .env to .gitignore.
+- Use secure production cookie settings.
+- Configure allowed CORS origins.
+
+---
+
+# 16. RESPONSIVE DESIGN
+
+The complete application must work on:
+
+- Desktop
+- Laptop
+- Tablet
+- Android phones
+- iPhones
+
+Test at:
+- 360px
+- 390px
+- 768px
+- 1024px
+- 1440px
+- 1920px
+
+Requirements:
+- No horizontal overflow
+- Proper typography
+- Responsive navigation
+- Responsive cards
+- Responsive admin sidebar
+- Mobile-friendly forms
+- Touch-friendly controls
+- Optimized images
+- Correct spacing
+
+Do not simply shrink the desktop UI.
+
+Design mobile layouts intentionally.
+
+---
+
+# 17. SEO AND ACCESSIBILITY
+
+Implement:
+
+- Page titles
+- Meta descriptions
+- Open Graph tags
+- Twitter cards
+- Canonical URLs
+- Sitemap
+- Robots.txt
+- Structured data for Person and WebSite
+- Semantic HTML
+- Descriptive image alt text
+- Keyboard navigation
+- Visible focus states
+- Accessible form labels
+- Appropriate color contrast
+
+Do not add false reviews or ratings to structured data.
+
+---
+
+# 18. PERFORMANCE OPTIMIZATION
+
+Implement:
+
+- Lazy loading
+- Image optimization
+- Code splitting
+- Route-level loading
+- React memoization where useful
+- API caching
+- Database indexes
+- Pagination
+- Compression
+- Efficient animations
+- Error boundaries
+- Loading skeletons
+
+Avoid unnecessary re-renders and huge bundles.
+
+Target strong Lighthouse performance, accessibility, best practices, and SEO scores.
+
+Do not claim a particular score without running an actual audit.
+
+---
+
+# 19. SECURITY REQUIREMENTS
+
+Implement:
+
+- Password hashing
+- HTTP-only cookies
+- Secure cookie configuration
+- CSRF protection where applicable to the authentication design
+- Rate limiting
+- Helmet security headers
+- Input validation
+- Output sanitization
+- File upload validation
+- MongoDB injection protection
+- Secure error responses
+- Admin route protection
+- CORS allowlist
+- No sensitive information in logs
+- No exposed secrets
+
+Do not trust frontend-only authorization.
+
+All admin permissions must be verified on the backend.
+
+---
+
+# 20. TESTING AND QUALITY ASSURANCE
+
+Write and execute tests.
+
+Backend:
+- Health API
+- Database connection
+- Authentication
+- Authorization
+- Project CRUD
+- Skill CRUD
+- Contact validation
+- File upload validation
+- Security middleware
+
+Frontend:
+- Page rendering
+- Navigation
+- Responsive layout
+- Project filters
+- Theme switching
+- Contact form
+- API error states
+- Admin protected routes
+
+Production:
+- Frontend build
+- Backend startup
+- Environment validation
+- Database connection
+- API integration
+- Mobile layout
+- Browser console errors
+- Broken links
+- Missing images
+- Authentication workflow
+
+Fix every important error found.
+
+Do not report tests as passed unless they were actually executed.
+
+---
+
+# 21. DEPLOYMENT ARCHITECTURE
+
+Prepare for:
+
+Frontend:
+Vercel
+
+Backend:
+A suitable Node.js hosting platform that supports persistent backend execution.
+
+Database:
+MongoDB Atlas
+
+File storage:
+Cloudinary or another persistent object storage service.
+
+Deployment must include:
+- Production environment variables
+- MongoDB Atlas configuration
+- CORS configuration
+- Frontend API URL
+- Backend deployment settings
+- File storage configuration
+- Build and start commands
+- Domain configuration instructions
+- Production security settings
+
+If deploying Express on Vercel, implement and verify a Vercel-compatible serverless entry point.
+
+Otherwise, deploy the backend separately.
+
+Do not assume the deployment succeeded.
+
+Verify health endpoints and frontend-to-backend connectivity.
+
+---
+
+# 22. REQUIRED DOCUMENTATION
+
+Create a complete README.md.
+
+Include:
+
+1. Project overview
+2. Main features
+3. Technology stack
+4. Folder structure
+5. Prerequisites
+6. Installation
+7. MongoDB setup
+8. Environment configuration
+9. Local development
+10. Admin account creation
+11. Database seeding
+12. Testing
+13. Production build
+14. Vercel deployment
+15. Backend deployment
+16. MongoDB Atlas setup
+17. Troubleshooting
+
+Also create:
+
+docs/DATABASE_SCHEMA.md
+docs/API_DOCUMENTATION.md
+docs/ADMIN_GUIDE.md
+docs/LOCAL_SETUP.md
+docs/DEPLOYMENT_GUIDE.md
+
+---
+
+# 23. AUTONOMOUS AGENT WORKFLOW
+
+You must follow this workflow.
+
+## PHASE 1 — INSPECT
+
+- Inspect the current workspace.
+- Identify existing files and folders.
+- Identify existing portfolio code.
+- Preserve useful work.
+- Identify missing functionality.
+- Check the available runtime and dependencies.
+
+Do not overwrite important existing files blindly.
+
+## PHASE 2 — PLAN
+
+Create a development plan.
+
+Break the work into frontend, backend, database, admin, security, testing, and deployment.
+
+Create a checklist and track completion.
+
+## PHASE 3 — BUILD BACKEND
+
+- Initialize Express.
+- Configure MongoDB.
+- Create models.
+- Implement APIs.
+- Implement authentication.
+- Implement validation.
+- Implement security middleware.
+- Implement upload handling.
+- Add seed and admin setup scripts.
+
+## PHASE 4 — BUILD FRONTEND
+
+- Initialize React and Vite.
+- Configure Tailwind and Bootstrap.
+- Create design system.
+- Build all public pages.
+- Create reusable components.
+- Implement animations.
+- Connect APIs.
+- Implement theme switching.
+- Build responsive layouts.
+
+## PHASE 5 — BUILD ADMIN
+
+- Secure login.
+- Dashboard.
+- Content management.
+- Project management.
+- Profile management.
+- Skills management.
+- Contact message management.
+- Resume management.
+- Media management.
+- Settings and SEO.
+
+## PHASE 6 — INTEGRATION
+
+Connect every frontend page to the backend.
+
+Verify:
+- Data loading
+- Error handling
+- Loading states
+- CRUD operations
+- Authentication
+- Admin authorization
+- Dynamic public content
+
+## PHASE 7 — TEST AND DEBUG
+
+Run the application.
+
+Execute tests.
+
+Fix build errors, runtime errors, broken routes, API errors, UI issues, and security issues.
+
+Do not stop at the first successful build.
+
+## PHASE 8 — PRODUCTION PREPARATION
+
+Prepare environment examples, deployment configurations, documentation, and production checks.
+
+## PHASE 9 — FINAL REPORT
+
+At completion, provide:
+
+1. Project structure created.
+2. Features implemented.
+3. Backend API status.
+4. Database status.
+5. Admin functionality status.
+6. Tests executed and their actual results.
+7. Production build status.
+8. Required environment variables.
+9. Local startup commands.
+10. Deployment instructions.
+11. Known limitations.
+12. Remaining tasks.
+
+---
+
+# 24. STRICT DEVELOPMENT RULES
+
+1. Build a real working application, not a static mockup.
+2. Do not leave important buttons non-functional.
+3. Do not create fake authentication.
+4. Do not hardcode portfolio content that should be admin-managed.
+5. Do not invent project information.
+6. Do not expose credentials.
+7. Do not store passwords in plain text.
+8. Do not use fake analytics.
+9. Do not create fake testimonials.
+10. Do not ignore mobile responsiveness.
+11. Do not ignore backend validation.
+12. Do not put all logic in App.jsx.
+13. Do not put all API logic in one controller.
+14. Do not use local storage as a substitute for secure admin authentication.
+15. Do not silently swallow errors.
+16. Do not claim successful deployment without verification.
+17. Do not remove working existing functionality without a reason.
+18. Use clean, maintainable, documented code.
+19. Use accessible and semantic components.
+20. Prioritize functionality, security, performance, and design equally.
+
+If an external service requires credentials, build the integration, provide an environment variable example, and document the configuration rather than pretending the service is connected.
+
+---
+
+# 25. FINAL QUALITY TARGET
+
+The final portfolio should feel like a premium developer product.
+
+It must have:
+
+- Exceptional visual design
+- Professional developer branding
+- Impressive hero section
+- Smooth and tasteful animations
+- Complete project showcase
+- Real GitHub integration
+- Dynamic database-driven content
+- Functional contact form
+- Resume management
+- Secure admin dashboard
+- Complete CRUD operations
+- Responsive mobile experience
+- Strong security
+- SEO optimization
+- Good performance
+- Clean architecture
+- Automated testing
+- Deployment documentation
+
+The final result must be suitable for presenting to recruiters, software companies, hiring managers, and potential clients.
+
+# FINAL COMMAND TO THE AI AGENT
+
+START NOW.
+
+Inspect my workspace and begin Phase 1.
+
+Create the complete my-portfolio project with separate client and server applications.
+
+Do not stop after generating a plan or creating the UI.
+
+Continue through implementation, integration, testing, debugging, and production preparation.
+
+Work autonomously wherever possible.
+
+When credentials or external authorization are required, clearly identify what I must provide.
+
+Prioritize a complete, secure, responsive, premium-quality, production-ready application.
+
+Your goal is to deliver my best professional Full-Stack Developer Portfolio — not just a portfolio design.
