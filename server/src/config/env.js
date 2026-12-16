@@ -97,6 +97,9 @@ export function validateEnvironment() {
       console.error(`[Env] ${msg}`);
     }
   }
+  if (errors.length > 0) {
+    throw new Error(`Environment validation failed: ${errors.join(" ")}`);
+  }
 
   return {
     nodeEnv,
@@ -108,4 +111,5 @@ export function validateEnvironment() {
     warnings,
     errors,
   };
+ 
 }
